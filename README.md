@@ -1,22 +1,82 @@
-# JUNHYUCK6042
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,100:004e92&height=280&section=header&text=JUN%20HYUK&fontSize=90&fontColor=ffffff" width="100%" />
+</p>
 
-정보보안 전문가를 목표로 웹 해킹, 네트워크 보안, 시스템 보안을 공부하고 있습니다.
+<h1 align="center">🛡️ JUNHYUK</h1>
+<h3 align="center">Security Researcher | Web Hacking | Network Security</h3>
 
-## 🛡️ About Me
-- 네트워크 보안 / 웹 해킹 / 시스템 보안 학습 중
-- 실습 내용을 GitHub에 정리하며 포트폴리오화하는 중
-- CTF, 패킷 분석, 취약점 분석에 관심이 많음
+---
 
-## 🔥 Currently Studying
-- ARP Spoofing
-- ICMP Redirect
+## 👨‍💻 About Me
+
+- 정보보안 전문가를 목표로 공부하고 있습니다  
+- Web Hacking / Network Security / System Security  
+- 실습 내용을 GitHub에 기록하며 포트폴리오를 만들고 있습니다  
+
+---
+
+## 🧠 Security Interests
+
+- Web Security
+- Network Security
+- System Security
 - Packet Analysis
-- API Security
-- Linux / Git / Wireshark / Burp Suite
-
-## 📂 Main Repositories
-- Security
+- Vulnerability Analysis
 - CTF
 
-## 🎯 Goal
-꾸준히 실습하고 기록해서 보안 포트폴리오를 체계적으로 만드는 것
+---
+
+## 🧪 Security Labs
+
+- ARP Spoofing
+- ICMP Redirect
+- Packet Sniffing
+- TCP/IP Packet Analysis
+- Wireshark Analysis
+
+---
+
+## 🔧 Tools
+
+![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux)
+![Kali](https://img.shields.io/badge/Kali_Linux-purple?style=for-the-badge&logo=kalilinux)
+![Wireshark](https://img.shields.io/badge/Wireshark-blue?style=for-the-badge&logo=wireshark)
+![BurpSuite](https://img.shields.io/badge/BurpSuite-orange?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-red?style=for-the-badge&logo=git)
+![VSCode](https://img.shields.io/badge/VSCode-blue?style=for-the-badge&logo=visualstudiocode)
+
+---
+
+## 💻 Languages
+
+![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python)
+![C](https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c)
+![Bash](https://img.shields.io/badge/Bash-black?style=for-the-badge&logo=gnubash)
+
+---
+
+## 📂 Main Projects
+
+| Project | Description |
+|------|-------------|
+| Security | 보안 실습 및 분석 정리 |
+| CTF | Dreamhack CTF 문제 풀이 |
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=JUNHYUK6042&show_icons=true&theme=tokyonight)
+
+---
+
+## 📈 Most Used Language
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JUNHYUK6042&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 Goal
+
+꾸준한 보안 실습과 기록을 통해  
+**Security Portfolio를 구축하는 것**
