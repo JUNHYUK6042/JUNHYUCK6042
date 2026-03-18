@@ -26,16 +26,6 @@
 
 ---
 
-## 🧪 Security Labs
-
-- ARP Spoofing
-- ICMP Redirect
-- Packet Sniffing
-- TCP/IP Packet Analysis
-- Wireshark Analysis
-
----
-
 ## 🔧 Tools
 
 ![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux)
@@ -44,23 +34,6 @@
 ![BurpSuite](https://img.shields.io/badge/BurpSuite-orange?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-red?style=for-the-badge&logo=git)
 ![VSCode](https://img.shields.io/badge/VSCode-blue?style=for-the-badge&logo=visualstudiocode)
-
----
-
-## 💻 Languages
-
-![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python)
-![C](https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c)
-![Bash](https://img.shields.io/badge/Bash-black?style=for-the-badge&logo=gnubash)
-
----
-
-## 📂 Main Projects
-
-| Project | Description |
-|------|-------------|
-| Security | 보안 실습 및 분석 정리 |
-| CTF | Dreamhack CTF 문제 풀이 |
 
 ---
 
@@ -73,10 +46,3 @@
 ## 📈 Most Used Language
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JUNHYUK6042&layout=compact&theme=tokyonight)
-
----
-
-## 🔥 Goal
-
-꾸준한 보안 실습과 기록을 통해  
-**Security Portfolio를 구축하는 것**
